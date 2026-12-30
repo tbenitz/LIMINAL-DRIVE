@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,user-scalable=no"><meta name="theme-color" content="#0a1019">
+<title>LIMINAL DRIVE — The Empty World</title>
+<link rel="stylesheet" href="./style.css"><link rel="icon" href="data:,">
+</head><body>
+<canvas id="world"></canvas>
+<section id="title">
+ <div id="intro">
+  <div class="eyebrow"><svg width="43" height="22" viewBox="0 0 43 22" fill="currentColor" aria-hidden="true"><path d="M1 20a20 20 0 0 1 40 0H28l-6-12 2 12h-6l2-12-6 12Z"/></svg> The Empty World</div>
+  <h1>LIMINAL<br>DRIVE<span>.</span></h1>
+  <div id="choose"><label>Journey<select id="mode"></select></label><label>Vehicle<select id="vehicle"></select></label></div>
+  <div class="line"><button id="start" class="primary" disabled>Loading road</button><button id="resume" hidden>Continue</button></div>
+  <div id="notice" role="status"></div>
+ </div>
+ <footer><button id="options">Settings</button><button id="library">Radio</button><button id="manual">Controls</button><div id="where"></div></footer>
+</section>
+<section id="hud" hidden>
+ <div id="north" class="top"></div><div id="clue" class="top"></div>
+ <canvas width="320" height="320" id="mini"></canvas>
+ <div id="speed"></div><div id="condition"></div><div id="track"></div><div id="hint"></div><div id="toast"></div>
+</section>
+<div id="shade" hidden><section id="dialog"><header><h2></h2><button id="back" aria-label="Close">×</button></header><nav></nav><main></main></section></div>
+<div id="photo" hidden></div>
+<div id="fatal" hidden></div>
+<script type="importmap">{"imports":{"three":"./engine.js","three/examples/jsm/loaders/GLTFLoader.js":"./engine.js","three/examples/jsm/loaders/RGBELoader.js":"./engine.js","meshoptimizer/meshopt_decoder.module.js":"./engine.js"}}</script>
+<script type="module" src="./main.js"></script>
+</body></html>
